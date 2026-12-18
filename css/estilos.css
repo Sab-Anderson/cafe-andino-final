@@ -1,0 +1,335 @@
+:root {
+    --cafe: #241106;
+    --cafe_claro: #3b1e0d;
+    --crema: #fbf8f4;
+    --crema_oscuro: #f3eadf;
+    --dorado: #c6852d;
+    --dorado_oscuro: #a86d1f;
+    --texto: #241106;
+    --muted: #5e5046;
+    --blanco: #ffffff;
+    --borde: #e7ddd0;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    background-color: var(--crema);
+    color: var(--texto);
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    color: var(--cafe);
+    letter-spacing: -0.02em;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--dorado);
+    outline-offset: 2px;
+}
+
+.navbar_top {
+    background-color: var(--crema);
+    border-bottom: 1px solid var(--borde);
+}
+
+.navbar_top .nav-link {
+    color: var(--muted);
+    font-weight: 500;
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.5rem;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar_top .nav-link:hover,
+.navbar_top .nav-link:focus {
+    color: var(--cafe);
+    background-color: var(--crema_oscuro);
+}
+
+.navbar_top .nav-link.active {
+    color: var(--dorado_oscuro);
+    font-weight: 700;
+}
+
+.btn_dorado {
+    background-color: var(--dorado);
+    border-color: var(--dorado);
+    color: var(--blanco);
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn_dorado:hover,
+.btn_dorado:focus {
+    background-color: var(--dorado_oscuro);
+    border-color: var(--dorado_oscuro);
+    color: var(--blanco);
+}
+
+.btn_dorado:active {
+    transform: scale(0.99);
+}
+
+.btn_cafe {
+    background-color: var(--cafe);
+    border-color: var(--cafe);
+    color: var(--blanco);
+    font-weight: 600;
+    border-radius: 0.5rem;
+}
+
+.btn_cafe:hover,
+.btn_cafe:focus {
+    background-color: var(--cafe_claro);
+    border-color: var(--cafe_claro);
+    color: var(--blanco);
+}
+
+.btn_borde {
+    border: 1px solid #d5c9bc;
+    color: var(--cafe);
+    background-color: var(--blanco);
+    font-weight: 500;
+    border-radius: 0.5rem;
+}
+
+.btn_borde:hover,
+.btn_borde:focus {
+    background-color: var(--crema_oscuro);
+    border-color: var(--cafe);
+    color: var(--cafe);
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: var(--crema_oscuro);
+    color: var(--dorado_oscuro);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.375rem;
+}
+
+.bloque_crema {
+    background-color: var(--crema_oscuro);
+}
+
+.bloque_cafe {
+    background-color: var(--cafe);
+    color: var(--blanco);
+}
+
+.bloque_cafe h2,
+.bloque_cafe h3 {
+    color: var(--blanco);
+}
+
+.texto_dorado {
+    color: var(--dorado);
+}
+
+.link_dorado {
+    color: var(--dorado_oscuro);
+}
+
+.bloque_cta {
+    background-color: var(--dorado);
+    color: var(--cafe);
+}
+
+.carousel,
+.carousel-inner {
+    touch-action: pan-y pinch-zoom;
+}
+
+.img_carrusel {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+}
+
+.img_redondeada {
+    border-radius: 1.25rem;
+    object-fit: cover;
+}
+
+.img_finca {
+    max-height: 390px;
+}
+
+.img_cerezo {
+    max-height: 380px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--dorado);
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(36, 17, 6, 0.08);
+    border-color: #d6c3ad;
+}
+
+.paso {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.paso_crema {
+    background-color: var(--crema_oscuro);
+    color: var(--dorado_oscuro);
+}
+
+.paso_cafe {
+    background-color: var(--cafe);
+    color: var(--blanco);
+}
+
+.caja_calidad {
+    background-color: var(--cafe_claro);
+}
+
+.tarjeta_testimonio {
+    background-color: var(--crema_oscuro);
+    border: 1px solid var(--borde);
+    border-radius: 1rem;
+}
+
+/* Productos */
+.portada_productos {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+}
+
+.portada_productos::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(24, 11, 4, 0.88) 0%, rgba(24, 11, 4, 0.55) 100%);
+}
+
+.portada_productos .container {
+    position: relative;
+    z-index: 1;
+}
+
+.badge_portada {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #f7e6cf;
+    letter-spacing: 0.08em;
+}
+
+.titulo_portada {
+    max-width: 650px;
+}
+
+.texto_portada {
+    max-width: 560px;
+}
+
+.subtitulo_catalogo {
+    background-color: var(--cafe);
+}
+
+.img_producto {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.formato_prod {
+    color: var(--dorado_oscuro);
+    letter-spacing: 0.05em;
+}
+
+.pie_tarjeta {
+    border-color: var(--borde) !important;
+}
+
+.footer {
+    background-color: var(--cafe);
+    color: #e6ddd3;
+}
+
+.footer a {
+    color: #e6ddd3;
+    text-decoration: none;
+}
+
+.footer a:hover,
+.footer a:focus {
+    color: var(--dorado);
+    text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+    .img_carrusel {
+        height: 260px;
+    }
+}
+
+/* Contacto */
+.mapa_contenedor {
+    min-height: 300px;
+    border: 1px solid var(--borde);
+    background-color: var(--crema_oscuro);
+}
+
+.mapa_contenedor iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.tabla_cafe thead th {
+    background-color: var(--cafe);
+    color: var(--blanco);
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 0;
+    padding: 0.9rem 1rem;
+}
+
+.tabla_cafe tbody td {
+    padding: 0.9rem 1rem;
+    font-size: 0.9rem;
+    border-color: var(--borde);
+}
